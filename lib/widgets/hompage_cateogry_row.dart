@@ -3,14 +3,14 @@ import 'package:nutriflex/core/const/extension/app_extension.dart';
 import 'package:nutriflex/core/const/sizes/app_sizes.dart';
 import 'package:nutriflex/data/model/category.dart';
 
-class CategoryRow extends StatefulWidget {
-  const CategoryRow({super.key});
+class HompageCateogryRow extends StatefulWidget {
+  const HompageCateogryRow({super.key});
 
   @override
-  State<CategoryRow> createState() => _CategoryRowState();
+  State<HompageCateogryRow> createState() => _CategoryRowState();
 }
 
-class _CategoryRowState extends State<CategoryRow> {
+class _CategoryRowState extends State<HompageCateogryRow> {
   int tracker = 0;
   @override
   Widget build(BuildContext context) {

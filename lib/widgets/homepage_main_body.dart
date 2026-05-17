@@ -1,12 +1,13 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
+import 'package:go_router/go_router.dart';
 import 'package:nutriflex/core/const/extension/app_extension.dart';
 import 'package:nutriflex/core/const/sizes/app_sizes.dart';
 import 'package:nutriflex/data/model/images_list.dart';
 
-class MainBody extends StatelessWidget {
-  const MainBody({super.key});
+class HomepageMainBody extends StatelessWidget {
+  const HomepageMainBody({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -16,7 +17,10 @@ class MainBody extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            Image.asset(e.image, height: context.height * .4),
+            GestureDetector(
+              onTap: () => context.go('/cart', extra: e),
+              child: Image.asset(e.image, height: context.height * .4),
+            ),
             const Gap(AppSizes.kspace8),
             Text(
               e.name,

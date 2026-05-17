@@ -7,6 +7,7 @@ class AppTheme {
       primary: Color(0xff010100),
       tertiary: Colors.black,
       secondary: Color(0xffcfcdc2),
+      onPrimary: Colors.grey.withValues(alpha: .3),
     ),
     textTheme: TextTheme(
       displayLarge: TextStyle(

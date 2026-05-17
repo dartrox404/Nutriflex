@@ -1,20 +1,24 @@
 import 'package:flutter/material.dart';
+import 'package:go_router/go_router.dart';
 import 'package:iconsax/iconsax.dart';
 import 'package:nutriflex/core/const/extension/app_extension.dart';
 import 'package:nutriflex/core/const/sizes/app_sizes.dart';
 
-class MyAppBar extends StatelessWidget {
-  const MyAppBar({super.key});
+class HomepageHeader extends StatelessWidget {
+  const HomepageHeader({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceBetween,
       children: [
-        Icon(
-          Iconsax.textalign_left,
-          size: AppSizes.kiconXl,
-          color: context.appcolors.primary,
+        GestureDetector(
+          onTap: () => Scaffold.of(context).openDrawer(),
+          child: Icon(
+            Iconsax.textalign_left,
+            size: AppSizes.kiconXl,
+            color: context.appcolors.primary,
+          ),
         ),
         Text(
           'Nutriflex',
@@ -24,10 +28,13 @@ class MyAppBar extends StatelessWidget {
             color: context.appcolors.primary,
           ),
         ),
-        Icon(
-          Iconsax.shopping_bag,
-          color: context.appcolors.primary,
-          size: AppSizes.kiconXl,
+        GestureDetector(
+          onTap: () => context.go('/cart'),
+          child: Icon(
+            Iconsax.shopping_bag,
+            color: context.appcolors.primary,
+            size: AppSizes.kiconXl,
+          ),
         ),
       ],
     );

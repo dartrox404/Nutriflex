@@ -6,8 +6,8 @@ import 'package:nutriflex/core/const/extension/app_extension.dart';
 import 'package:nutriflex/core/const/sizes/app_sizes.dart';
 import 'package:nutriflex/data/provider/digit_provider.dart';
 
-class Footer extends ConsumerWidget {
-  const Footer({super.key});
+class HomepageFooter extends ConsumerWidget {
+  const HomepageFooter({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -29,7 +29,7 @@ class Footer extends ConsumerWidget {
               child: Container(
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: context.appcolors.secondary,
+                  color: context.appcolors.onPrimary,
                 ),
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
@@ -51,7 +51,7 @@ class Footer extends ConsumerWidget {
               child: Container(
                 decoration: BoxDecoration(
                   shape: BoxShape.circle,
-                  color: context.appcolors.secondary,
+                  color: context.appcolors.onPrimary,
                 ),
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
