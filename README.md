@@ -6,7 +6,11 @@ A clean, production-ready Flutter supplements browsing app built with **Riverpod
 ![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=Dart&logoColor=white)
 
 ## 🖼️ Images
-!([UI](assets/images/app_image.png))
+
+
+![UI](assets/images/app_image.png)
+
+
 ## ✨ Features
 
 | | Feature |
